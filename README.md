@@ -91,7 +91,7 @@ For local conversion of these .md format files, to other friendly formats, I rec
 ---------------------------------------------------------------------------------------------
 <ins>Additional Notes for the CCNA v1.1 Exam</ins>
 
-- Day 3a. [How the TCP/IP Model Actually Works]
+- Day 3a. [How the TCP/IP Model Actually Works](https://github.com/psaumur/CCNA_Course_Notes/blob/main/Course_Notes/PortFast%20(STP%20Toolkit).md)
 - Day 21a. [PortFast (STP Toolkit)]
 - Day 21b. [BPDU Guard & BPDU Filter (STP Toolkit)]
 - Day 21c. [Root Guard (STP Toolkit)]
