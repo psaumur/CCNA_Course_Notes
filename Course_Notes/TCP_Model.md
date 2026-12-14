@@ -78,13 +78,13 @@ The model is a description, not a law.
 
 - Different textbooks/courses use slightly different models (4-layer, 5-layer, etc.)
 
-image.png
+<img width="412" height="252" alt="image" src="https://github.com/user-attachments/assets/e7388abb-a6ed-4080-a74c-5b3ab2ddb155" />
 
 ---
 
 ### <ins>Sending A Letter (An Analogy)</ins>
 
-image.png
+<img width="806" height="193" alt="image" src="https://github.com/user-attachments/assets/187aba62-908c-4909-a00f-165a460e08f9" />
 
 You write a letter addressed to your friend, <ins>Bob</ins>.
 
@@ -101,49 +101,38 @@ The letter, addressed to <ins>Bob</ins>, is read by <ins>Bob</ins>.
 
 ### <ins>Building A Model</ins>
 
-image.png
+<img width="806" height="193" alt="image" src="https://github.com/user-attachments/assets/3265cdff-1484-498e-9f86-55e8b81407f4" />
 
-<aside>
 
-<ins>Content Layer</ins>: 
+```
+Content Layer: 
 
 The text of the letter, what you actually want to say.
-
-</aside>
-
-<aside>
-
-<ins>Recipient Layer</ins>:
+```
+```
+Recipient Layer:
 
 “To Bob” vs “To: Bob’s wife” : the intended recipient inside the house
+```
 
-</aside>
-
-<aside>
-
-<ins>Address Layer</ins>: 
+```
+Address Layer: 
 
 The intended destination address for the house where the recipient lives.
+```
 
-</aside>
-
-<aside>
-
-<ins>Local Delivery Layer</ins>:
+```
+Local Delivery Layer:
 
 Delivery to the next stop on the path using cars/trucks: Post Office A, then Post Office B, then Bob’s House.
+```
+<img width="317" height="204" alt="image" src="https://github.com/user-attachments/assets/2f8ccb8a-8887-4896-ab12-2913f95818b4" />
 
-</aside>
-
-image.png
-
-<aside>
-
-<ins>Infrastructure Layer</ins>:
+```
+Infrastructure Layer:
 
 The roads that carry the cars and trucks.
-
-</aside>
+```
 
 ---
 
@@ -162,19 +151,19 @@ What happens inside one layer doesn’t change the job of the other layers.
 
 ### <ins>The TCP/IP Model</ins>
 
-image.png
+<img width="707" height="355" alt="image" src="https://github.com/user-attachments/assets/ae71dc38-ae05-49a6-b597-923151652c82" />
 
 Analogy mapped to actual network processes
 
-image.png
+<img width="776" height="406" alt="image" src="https://github.com/user-attachments/assets/a7f0d115-2a2a-4648-9054-d347a1b5ec05" />
 
 ---
 
 ### <ins>Layer 1: The Physical Layer</ins>
 
-image.png
+<img width="183" height="221" alt="image" src="https://github.com/user-attachments/assets/abec9dfa-0813-402f-b8c6-ffb7f2601e81" />
 
-image.png
+<img width="658" height="71" alt="image" src="https://github.com/user-attachments/assets/96d5d8c0-160a-4a4b-9d32-1b4fd3836ca9" />
 
 The <ins>Physical Layer</ins> (Layer 1) sends and receives bits as electrical, optical, radio signals over the medium.
 
@@ -188,15 +177,15 @@ The physical aspects of transmitting data are very complex.
 
 - Network engineers typically don’t have to know the low-level details.
 
-image.png
+<img width="610" height="183" alt="image" src="https://github.com/user-attachments/assets/6e98a1b7-ed24-4e76-8d2f-3c4b0179c2cb" />
 
 ---
 
 ### <ins>Layer 2: Local Network Layer</ins>
 
-image.png
+<img width="174" height="219" alt="image" src="https://github.com/user-attachments/assets/be857641-5826-4709-8301-09ea90bca672" />
 
-image.png
+<img width="681" height="122" alt="image" src="https://github.com/user-attachments/assets/ccbd2de8-8341-4355-a44d-1e10da054772" />
 
 The <ins>Local Network layer</ins> (Layer 2) provides <ins>hop-to-hop</ins> delivery of messages on a local network.
 
@@ -219,9 +208,9 @@ Protocols at this layer include:
 
 ### <ins>Layer 3: Internet Layer</ins>
 
-image.png
+<img width="179" height="221" alt="image" src="https://github.com/user-attachments/assets/9022bed3-85c8-4c61-9fbe-237e449bd364" />
 
-image.png
+<img width="655" height="102" alt="image" src="https://github.com/user-attachments/assets/445eabb1-bcc4-473c-af58-e697865efd26" />
 
 The Internet layer (Layer 3) provides end-to-end delivery between hosts across multiple networks.
 
@@ -242,9 +231,9 @@ Protocols at this layer include:
 
 ### <ins>Layer 4: Transport Layer</ins>
 
-image.png
+<img width="177" height="222" alt="image" src="https://github.com/user-attachments/assets/6bfe47c5-c6eb-4261-ac95-3916689d14c7" />
 
-image.png
+<img width="708" height="178" alt="image" src="https://github.com/user-attachments/assets/34daf503-3c51-4720-8b7d-6c0ac769663b" />
 
 The <ins>Transport layer</ins> (Layer 4) provides end-to-end communication between application processes.
 
@@ -265,9 +254,9 @@ Protocols at this layer include:
 
 ### <ins>Layer 5: Application Layer</ins>
 
-image.png
+<img width="174" height="218" alt="image" src="https://github.com/user-attachments/assets/e443dd0d-4404-41b8-9d1b-e8c0be7f3f3e" />
 
-image.png
+<img width="727" height="166" alt="image" src="https://github.com/user-attachments/assets/c9fc0c06-2e08-4ef3-94b4-877412c33730" />
 
 The <ins>Application layer</ins> (Layer 5) is where network communications meet applications.
 
@@ -303,7 +292,7 @@ The <ins>Physical Layer</ins> transmits the bits as signals over the physical me
 
 - The <ins>L2 header</ins> is transmitted first, and the <ins>L2 trailer</ins> is transmitted last.
 
-image.png
+<img width="742" height="315" alt="image" src="https://github.com/user-attachments/assets/e9c29ec9-dee0-40a5-adcf-30602b1c2e3d" />
 
 <ins>Decapsulation</ins>:
 
@@ -315,13 +304,13 @@ The device examines the information in the Layer 2 header and trailer, and then 
 
 The application processes the data and, if needed, generates a response that goes back down the stack.
 
-image.png
+<img width="735" height="303" alt="image" src="https://github.com/user-attachments/assets/06c1c2a0-c23a-44e4-9c44-ad7568286a5f" />
 
 ---
 
 ### <ins>Protocol Data Units (PDUs)</ins>
 
-image.png
+<img width="328" height="377" alt="image" src="https://github.com/user-attachments/assets/cf551d99-cd74-41c1-977f-ebd04121a956" />
 
 At each stage in the encapsulation / decapsulation process, there is a name given to the message:
 
@@ -347,7 +336,7 @@ The contents of each PDU (everything encapsulated by that layer’s header/trail
 
 ### <ins>Adjacent-Layer Interaction</ins>
 
-image.png
+<img width="787" height="308" alt="image" src="https://github.com/user-attachments/assets/ae827f77-16da-4e80-80be-c28c6f623caf" />
 
 Each layer provides a service to the layer above it, and is serviced by the layer below it (<ins>adjacent-layer interaction</ins>).
 
@@ -363,7 +352,7 @@ Each layer provides a service to the layer above it, and is serviced by the laye
 
 ### <ins>Same-Layer Interaction</ins>
 
-image.png
+<img width="780" height="307" alt="image" src="https://github.com/user-attachments/assets/041c9210-b51e-4fc9-9f1e-c9bb7acb5f98" />
 
 Each layer communicates with the same layer on other devices (<ins>same-layer interaction</ins>).
 
@@ -377,7 +366,7 @@ Each layer communicates with the same layer on other devices (<ins>same-layer in
 
 ### <ins>Separation of Layers</ins>
 
-image.png
+<img width="800" height="309" alt="image" src="https://github.com/user-attachments/assets/69b30746-9312-4dc8-a1d0-5799a192ad9e" />
 
 Each layer has it owns job and provides a specific service to the layers above.
 
@@ -391,7 +380,7 @@ That flexibility is one of the main benefits of a layered model.
 
 ### <ins>The OSI Model</ins>
 
-image.png
+<img width="304" height="251" alt="image" src="https://github.com/user-attachments/assets/a3432667-7bd0-40e4-8bdd-8eb7a24e5164" />
 
 TCP/IP development started in the 1970s (ARPANET work, early TCP/IP specs).
 
@@ -415,7 +404,7 @@ Most networking resources use a 5-layer model like the one covered in this video
 
 ### <ins>Other versions (not on exam)</ins>
 
-image.png
+<img width="757" height="428" alt="image" src="https://github.com/user-attachments/assets/e1769a31-ac13-4027-abb3-f3584b98ac31" />
 
 ---
 
@@ -423,16 +412,16 @@ image.png
 
 Understand that TCP/IP Layer model (and the Common 5-Layer model names) and their function.
 
-image.png
+<img width="745" height="425" alt="image" src="https://github.com/user-attachments/assets/76c59eb1-41e9-41b3-97e3-0a2c6f2a4033" />
 
 Understand the Encapsulation and Decapsulation processes.
 
-image.png
+<img width="801" height="236" alt="image" src="https://github.com/user-attachments/assets/211d6e76-f9af-4918-80a9-15bc46c0256e" />
 
 Understand PDUs (The layers they function on, and what they do)
 
-image.png
+<img width="354" height="383" alt="image" src="https://github.com/user-attachments/assets/68e0b2e6-595e-4d06-9879-c253794e4f3b" />
 
 Understand adjacent-layer and same-layer interaction
 
-image.png
+<img width="792" height="311" alt="image" src="https://github.com/user-attachments/assets/1dd43a05-5775-4d45-b1e8-86fd8c54fff6" />
