@@ -8,15 +8,14 @@ Prevents a port from becoming a Root Port by disabling it if superior BPDUs are 
 
 </aside>
 
----
 
-### <u>Root Bridge Placement</u>
+### <ins>Root Bridge Placement</ins>
 
 <img width="687" height="222" alt="image" src="https://github.com/user-attachments/assets/9ba8c7b8-9829-42d1-af76-b91f64b99c85" />
 
 SW1 is currently the Root Bridge. Traffic from Red and Blue VLANs has optimal flow.
 
-STP prevents loops by electing a Root Bridge and ensuring that each other Switch has only <u>one valid path</u> to reach it.
+STP prevents loops by electing a Root Bridge and ensuring that each other Switch has only <ins>one valid path</ins> to reach it.
 
 You shouldn’t randomly select the Root Bridge. Some things you should consider include:
 
@@ -33,14 +32,14 @@ Traffic from Red Subnet, now, has to traverse SW3, before SW1, before reaching t
 
 ---
 
-### <u>Root Guard: The Problem</u>
+### <ins>Root Guard: The Problem</ins>
 
 <img width="868" height="258" alt="image" src="https://github.com/user-attachments/assets/1b553fda-711b-4e67-9da0-a1b7d3395171" />
 
 Within your own LAN, you can easily control the Root Bridge by setting its priority to 0.
 
 - But there are cases where you might connect your LAN to other Switches outside of your direct control:
-    - A Service Provide offering <u>Metro Ethernet</u> service to customers
+    - A Service Provide offering <ins>Metro Ethernet</ins> service to customers
         - often used to connect sites within a MAN (Metropolitan Area Network)
 
 Even if you set your Root Bridge’s priority to 0, its role can be taken by another Switch with a lower MAC address.
@@ -51,17 +50,17 @@ With NO safeguard in place, SW1, SW2, and SW3 accept SW6 as the Root Bridge, aff
 
 - Frames from the SW3 to SW1 must take a detour through the customer’s LAN.
 
-<u>Root Guard</u> can be configured to protect your STP topology by preventing your switches from accepting superior <u>BPDUs</u> from Switches outside of your control.
+<ins>Root Guard</ins> can be configured to protect your STP topology by preventing your switches from accepting superior <ins>BPDUs</ins> from Switches outside of your control.
 
-- <u>Superior BPDU</u> = a BPDU that is superior in the STP algorithm (eg: claiming a better Root Bridge ID).
+- <ins>Superior BPDU</ins> = a BPDU that is superior in the STP algorithm (eg: claiming a better Root Bridge ID).
 
 ---
 
-### <u>Root Guard (The Solution)</u>
+### <ins>Root Guard (The Solution)</ins>
 
 <img width="859" height="260" alt="image" src="https://github.com/user-attachments/assets/a3f4caee-c052-42c4-9410-eb229856ed4f" />
 
-If you want to ensure that the Root Bridge remains in your LAN, you can configure <u>Root Guard</u> on the ports connected to Switches outside of your control.
+If you want to ensure that the Root Bridge remains in your LAN, you can configure <ins>Root Guard</ins> on the ports connected to Switches outside of your control.
 
 - SW2 G0/2, SW3 G0/2
 
@@ -69,12 +68,12 @@ Use `SW2(config-if)# spanning-tree guard root` to enable Root Guard on a port.
 
 - There is no command to enable it by default from global config mode.
 
-If a Root Guard-enabled port receives a BPDU, it will enter the <u>Broken</u> (Root Inconsistent) state, effectively disabling it.
+If a Root Guard-enabled port receives a BPDU, it will enter the <ins>Broken</ins> (Root Inconsistent) state, effectively disabling it.
 
 - The port will not be able to forward data frames and will discard any frames it receives.
 - SW1, SW2, and SW3 won’t accept SW6 as the Root Bridge.
 
-To re-enable a port disabled by Root Guard, you must <u>solve the issue that disabled the port</u>.
+To re-enable a port disabled by Root Guard, you must <ins>solve the issue that disabled the port</ins>.
 
 - The disabled port must stop receiving superior BDPU’s
 - Tell the customer to increase the priority value of their Switch.
@@ -85,7 +84,7 @@ Once the superior BPDUs received by SW2 G0/2 and SW3 G0/3 age out, the ports wil
 
 ---
 
-### <u>Root Guard: CLI Demonstration</u>
+### <ins>Root Guard: CLI Demonstration</ins>
 
 Customer’s SW6 has the Lowest Priority and MAC address so it’s still sending superior BPDU’s from that Switch BUT we’ve configured our Service Provider Switches to use Root Guard so the G0/2 ports on SW2 and SW3 become Broken (Root Inconsistent).
 
@@ -103,12 +102,12 @@ Once the network topology re-converges, SW1 becomes Root Bridge again and SW2 an
 
 ---
 >[!NOTE]
-You shouldn’t <u>always</u> configure Root Guard on every port connected to another network. 
+You shouldn’t <ins>always</ins> configure Root Guard on every port connected to another network. 
 For example, the Customer Switches connecting to the Service Provider, above, shouldn’t configure Root Guard on their Switch ports - this will cause the ports to Disable, blocking those links, rendering the Service Provider connection useless.
 
 ---
 
-### <u>SUMMARY</u>
+### <ins>SUMMARY</ins>
 
 When selecting a LAN’s Root Bridge, you should consider the following:
 
@@ -121,7 +120,7 @@ Within your own LAN, you can easily control the Root Bridge by setting it’s pr
 
 - There are cases where you might connect your Switches to other Switches outside of your control (eg: Service Provider + Client)
 
-<u>Root Guard</u> can be configured on specific ports to prevent them from accepting <u>superior BPDUs</u> from Switches outside of your control. 
+<ins>Root Guard</ins> can be configured on specific ports to prevent them from accepting <ins>superior BPDUs</ins> from Switches outside of your control. 
 
 Use `SW(config-if)# spanning-tree guard root` to enable Root Guard on a port.
 
@@ -129,7 +128,7 @@ Use `SW(config-if)# spanning-tree guard root` to enable Root Guard on a port.
 
 Root Guard prevents a port from becoming a root port if it receives a superior BPDU.
 
-- If the port receives a superior BPDU, it becomes <u>Broken (BKN) / Root Inconsistent (ROOT_Inc)</u>.
+- If the port receives a superior BPDU, it becomes <ins>Broken (BKN) / Root Inconsistent (ROOT_Inc)</ins>.
 
 If the Port stops receiving superior BPDUs, it will automatically recover.
 
