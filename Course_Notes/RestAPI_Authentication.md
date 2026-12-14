@@ -14,7 +14,7 @@ Many APIs track usage for analytics and billing purposes.
 
 - eg: charging customers according to how much they use the API.
 
-<img width="624" height="237" alt="image" src="https://github.com/user-attachments/assets/8382ea30-d307-44ff-8933-4daeeb4773e9" />
+<img width="624" height="237" alt="" src="https://github.com/user-attachments/assets/8382ea30-d307-44ff-8933-4daeeb4773e9" />
 
 ---
 
@@ -41,7 +41,7 @@ There are <ins>four types</ins>:
 
 <ins>Basic Authentication</ins> includes a username and password in the HTTP Headers of each API request for authentication.
 
-<img width="790" height="263" alt="image" src="https://github.com/user-attachments/assets/d5c80c97-3c4f-4c7f-9513-020230b740f0" />
+<img width="790" height="263" alt="" src="https://github.com/user-attachments/assets/d5c80c97-3c4f-4c7f-9513-020230b740f0" />
 
 These credentials are <ins>encoded</ins> in Base64 format but NOT <ins>encrypted</ins>.
 
@@ -63,7 +63,7 @@ The username/password are sent in the format `*username : password*`, encoded in
 - Since credentials are sent in every request, attackers could steal them if the connection is not properly secured.
 - Even if using HTTPS for encryption, relying solely on a username/password combination isn’t particularly secure.
 
-<img width="660" height="132" alt="image" src="https://github.com/user-attachments/assets/5d7b58e2-a845-4caa-a2f4-92fa06b42258" />
+<img width="660" height="132" alt="" src="https://github.com/user-attachments/assets/5d7b58e2-a845-4caa-a2f4-92fa06b42258" />
 
 ---
 
@@ -92,7 +92,7 @@ The term <ins>bearer</ins> means that anyone who possesses the token can use it.
 - Tokens need to be refreshed periodically, adding extra complexity to implement.
 - Should only be used with HTTPS.
 
-<img width="534" height="181" alt="image" src="https://github.com/user-attachments/assets/814ff619-8909-487a-85cd-1bb981323bfc" />
+<img width="534" height="181" alt="" src="https://github.com/user-attachments/assets/814ff619-8909-487a-85cd-1bb981323bfc" />
 
 ---
 
@@ -120,7 +120,7 @@ API Keys can be sent in:
 - If stolen, the key grants full access until revoked.
 - API Keys must be rotated manually to maintain security, whereas tokens expire automatically.
 
-<img width="598" height="133" alt="image" src="https://github.com/user-attachments/assets/b859b2d6-ebfb-48d3-a04e-f3691af03163" />
+<img width="598" height="133" alt="" src="https://github.com/user-attachments/assets/b859b2d6-ebfb-48d3-a04e-f3691af03163" />
 
 ---
 
@@ -149,7 +149,7 @@ The OAuth 2.0 authentication/authorization process consists of six steps:
 5. The <ins>Client App</ins> sends the access token to the resource server (eg: Google’s server hosting calendar data) to request the resource.
 6. The <ins>Resource Server</ins> validates the access token and provides the requested resource (calendar data) to the client app.
 
-<img width="895" height="264" alt="image" src="https://github.com/user-attachments/assets/1854afea-9e4a-4231-8542-3ccf27d081f2" />
+<img width="895" height="264" alt="" src="https://github.com/user-attachments/assets/1854afea-9e4a-4231-8542-3ccf27d081f2" />
 
 The <ins>access token</ins> granted in Step 4. functions just like the token used in <ins>bearer authentication</ins>
 
