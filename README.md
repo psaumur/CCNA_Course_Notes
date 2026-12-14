@@ -1,8 +1,8 @@
 # <ins>Complete CCNA 200-300 Course Notes for the 1.1 Exam</ins>
 
-This is my repository of my personal notes taken during Jeremy's IT Lab Complete CCNA 200-300 v1.0 course.
-Each "Day" is broken down into individual chapters. 
-You will find additional notes, due to exam objective changes, underneath the 1.0 notes.
+This is my repository of my personal notes taken during Jeremy's IT Lab Complete CCNA 200-300 v1.0 course.</br>
+Each "Day" is broken down into individual chapters.</br> 
+You will find additional notes, due to exam objective changes, underneath the 1.0 notes.</br>
 The CCNA 2.0 notes will be added whenever they become available in 2027.
 
 Jeremy's IT Lab [Complete Course for the CCNA 200-300](https://www.youtube.com/watch?v=H8W9oMNSuwo&list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) 
@@ -17,7 +17,7 @@ I also highly recommend his second set of [older labs](https://www.youtube.com/w
 To bulk download these course notes, use ```git clone https://github.com/psaumur/CCNA_Course_Notes.git```
 
 For browser based conversion of these .md format files, to PDF format, I recommend the online tool [Dillinger.io](https://dillinger.io/)
-For local conversion of these .md format files, to other friendly formats, I recommend the open source [Calibre](https://calibre-ebook.com/) ** Allows Bulk processing to mobile / iPad **
+For local conversion of these .md format files, to other friendly formats, I recommend the open source [Calibre](https://calibre-ebook.com/) [**Allows Bulk processing to mobile / iPad**]
 
 ---
 
