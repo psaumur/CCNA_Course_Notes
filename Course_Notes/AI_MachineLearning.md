@@ -25,7 +25,7 @@ AI is growing in importance, driven by increased computing power, availability o
 
 - Instead of hard-coded instructions (programmed by a human), ML algorithms identify patterns in data and make predictions or decisions based on those patterns.
 
-image.png
+<img width="760" height="311" alt="image" src="https://github.com/user-attachments/assets/50555600-0466-41e3-9e6f-3116333f6de8" />
 
 ---
 
@@ -47,7 +47,7 @@ image.png
 
 - A specialized subset of ML that uses multi-layered neural networks to handle large datasets and perform complex tasks like image recognition and natural language processing.
 
-image.png
+<img width="490" height="223" alt="image" src="https://github.com/user-attachments/assets/4db73cb5-d5a4-495a-943e-70010413f96b" />
 
 ---
 
@@ -59,7 +59,7 @@ Each input provided to the model for training for a corresponding label.
 
 By examining these labelled examples, the mode learns the relationship between the data and the given label.
 
-image.png
+<img width="870" height="241" alt="image" src="https://github.com/user-attachments/assets/20ced9e4-72f8-4159-a240-70bbc40175ea" />
 
 By training on labeled examples, the model learns to classify new, unseen data with high accuracy.
 
@@ -83,7 +83,7 @@ By training on labeled examples, the model learns to classify new, unseen data w
 - The model can discover patterns, structures, or relationships within the data (without human supervision).
 - It groups (clusters) similar data points based on shared features.
 
-image.png
+<img width="867" height="271" alt="image" src="https://github.com/user-attachments/assets/c0bb02a0-be6a-4d07-8a41-1ba3d0b1236e" />
 
 <ins>Advantages:</ins>
 
@@ -109,7 +109,7 @@ Reinforcement learning trains a model by rewarding or penalizing its actions in 
 - It takes an action and receives feedback (reward or penalty).
 - Over time, it learns which actions lead to the best results.
 
-image.png
+<img width="343" height="230" alt="image" src="https://github.com/user-attachments/assets/6dd84acf-00b6-4c41-8dc1-cf80a04c50ee" />
 
 Applications include:
 
@@ -137,7 +137,7 @@ Applications include:
 - Data is passed through multiple layers of nodes (neurons), with each layer extracting increasingly abstract features.
 - The neural network can be trained using supervised, unsupervised, and/or reinforcement methods.
 
-image.png
+<img width="738" height="218" alt="image" src="https://github.com/user-attachments/assets/6aa4579f-416e-4461-9623-63230c886795" />
 
 <ins>Advantages</ins>:
 
@@ -163,7 +163,7 @@ image.png
 - Uses machine learning to learn patterns from existing data and create new content, such as text, images, or audio.
     - ChatGPT, Gemini, Midjourney, DALL-E, etc.
 
-image.png
+<img width="501" height="239" alt="image" src="https://github.com/user-attachments/assets/2caa7ac2-8c2e-4f93-902c-f7ecfe92c4f8" />
 
 ---
 
@@ -200,7 +200,7 @@ image.png
 
 - It focuses on producing outputs that resemble the input that it was trained on.
 
-image.png
+<img width="688" height="222" alt="image" src="https://github.com/user-attachments/assets/dfa2a4a7-1253-4922-84e1-ca700585c719" />
 
 <ins>Applications</ins>:
 
@@ -239,15 +239,9 @@ image.png
 
 ---
 
-## <ins>AI in Cisco Catalyst Center</ins>
+## <ins>AI in Cisco Catalyst Center</ins> (This material is NOT on the CCNA 1.1 exam)
 
-(jitl.jp/cat-ai for a Cisco video going into more detail)
-
-<aside>
-
-<ins>NOTE</ins> : This material is NOT on the CCNA 1.1 exam
-
-</aside>
+([jitl.jp/cat-ai](jitl.jp/cat-ai) for a Cisco video going into more detail)
 
 Cisco Catalyst Center (formerly DNA Center) features a variety of AI-enable features to identify issues before they impact users, reduce the time required to resolve issues, and increase the performance and security of the network.
 
@@ -293,7 +287,7 @@ Features include…
 
 - Configuration generation, troubleshooting, script generation.
 
-image.png
+<img width="442" height="202" alt="image" src="https://github.com/user-attachments/assets/4ac0411b-3d45-46a0-9788-36e1f49872dd" />
 
 <ins>Cisco Catalyst Center</ins> includes several AI-enabled features:
 
