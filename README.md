@@ -1,4 +1,4 @@
-# Complete CCNA 200-300 Course Notes
+# <ins>Complete CCNA 200-300 Course Notes</ins>
 
 This is my repository of my personal notes taken during Jeremy's IT Lab Complete CCNA 200-300 v1.0 course.
 Each "Day" is broken down into individual chapters.
@@ -19,7 +19,7 @@ For local conversion of these .md format files, to other friendly formats, I rec
 
 ---
 
-# Course Day Chapter Notes:
+# <ins>Course Day Chapter Notes</ins> :
 
 - Day 1.  [Networking Devices](https://github.com/psaumur/CCNA/blob/main/Course_Notes/Network_Devices.md)
 - Day 2.  [Interfaces And Cables](https://github.com/psaumur/CCNA/blob/main/Course_Notes/Interfaces_and_Cables.md) 
