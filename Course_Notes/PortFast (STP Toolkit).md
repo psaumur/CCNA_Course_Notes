@@ -3,22 +3,24 @@
 
 <aside>
 
-**PortFast**:
+<ins>**PortFast**</ins>:
 
 Allows Switch ports connect to end hosts to immediately enter the STP Forwarding State, bypassing Listening and Learning.
 
 </aside>
 
-### <u>PortFast (The Problem)</u>
+---
+
+### <ins>PortFast (The Problem)</ins>
 
 <img width="748" height="214" alt="image" src="https://github.com/user-attachments/assets/09c49d11-d392-415a-b20b-eef8d76d2720" />
 
-When an end host connects to a Switch port, the port becomes <u>**Up/Up**</u> but can’t send/receive data yet.
+When an end host connects to a Switch port, the port becomes <ins>**Up/Up**</ins> but can’t send/receive data yet.
 
-It is a <u>Designated port</u> but will take 30 seconds before it enters the <u>Forwarding</u> state:
+It is a <ins>Designated port</ins> but will take 30 seconds before it enters the <ins>Forwarding</ins> state:
 
-- 15 seconds in <u>Listening</u>
-- 15 seconds in <u>Learning</u>.
+- 15 seconds in <ins>Listening</ins>
+- 15 seconds in <ins>Learning</ins>.
 
 This leads to a poor User experience.
 
@@ -28,13 +30,13 @@ This leads to a poor User experience.
 
 ---
 
-### <u>PortFast Configuration: Default</u>
+### <ins>PortFast Configuration: Default</ins>
 
 <img width="561" height="123" alt="image" src="https://github.com/user-attachments/assets/b74fe3cb-93d4-4717-bd06-99fbbfd8efcc" />
 
 When PortFast is configured on a port, the port immediately enters the Forwarding state when connected to another device.
 
-It bypasses the <u>Listening / Learning</u> states and can send/receive data right away.
+It bypasses the <ins>Listening / Learning</ins> states and can send/receive data right away.
 
 You can configure PortFast in two ways:
 
@@ -55,13 +57,13 @@ You can configure PortFast in two ways:
     SW1 (config)# spanning-tree portfast default
     ```
     
-    This enables PortFast on <u>all Access ports.</u>
+    This enables PortFast on <ins>all Access ports.</ins>
     
     <aside>
     
-    Connections between Switches are almost always <u>Trunk</u> links.
+    Connections between Switches are almost always <ins>Trunk</ins> links.
     
-    Connections to end hosts are almost always <u>Access</u> links.
+    Connections to end hosts are almost always <ins>Access</ins> links.
     
     </aside>
     
@@ -70,7 +72,7 @@ You can configure PortFast in two ways:
 
 ---
 
-### <u>PortFast on Trunk ports</u>
+### <ins>PortFast on Trunk ports</ins>
 
 <img width="568" height="99" alt="image" src="https://github.com/user-attachments/assets/e2055bd9-1a8b-41a5-97ce-571015bbd846" />
 
@@ -97,7 +99,7 @@ This can only be configured per-port in interface config mode:
 
 ---
 
-### <u>PortFast Edge</u>
+### <ins>PortFast Edge</ins>
 
 In modern Cisco Switches, if you use the commands covered in this lecture, the device will automatically add the `edge` keyword to the configuration.
 
@@ -127,13 +129,13 @@ You can use either version of the commands when configuring PortFast; the end re
 
 ---
 
-**SUMMARY**:
+<ins>**SUMMARY**</ins> :
 
 When a host connects to a Switch port, by default it takes 30 seconds before the port can send/receive data.
 
-<u>PortFast</u> allows a Switch port to immediately enter the STP <u>Forwarding</u> state, bypassing the <u>Listening</u> and <u>Learning</u> states.
+<ins>PortFast</ins> allows a Switch port to immediately enter the STP <ins>Forwarding</ins> state, bypassing the <ins>Listening</ins> and <ins>Learning</ins> states.
 
-It can be configured in <u>two ways</u>:
+It can be configured in <ins>two ways</ins>:
 
 1. Interface config mode:
     
@@ -149,7 +151,7 @@ It can be configured in <u>two ways</u>:
     SW1 (config)# spanning-tree portfast [edge] default
     ```
     
-    This enables PortFast on <u>all Access ports.</u>
+    This enables PortFast on <ins>all Access ports.</ins>
     
     You can then use `spanning-tree portfast` disable to disable PortFast on specific ports.
     
