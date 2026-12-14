@@ -1,6 +1,6 @@
 # Complete CCNA 200-300 Course Notes
 
-This is my repository of my personal notes taken during Jeremy's IT Lab Complete CCNA 200-300 course.
+This is my repository of my personal notes taken during Jeremy's IT Lab Complete CCNA 200-300 v1.0 course.
 Each "Day" is broken down into individual chapters.
 
 Jeremy's IT Lab [Complete Course for the CCNA 200-300](https://www.youtube.com/watch?v=H8W9oMNSuwo&list=PLxbwE86jKRgMpuZuLBivzlM8s2Dk5lXBQ) 
