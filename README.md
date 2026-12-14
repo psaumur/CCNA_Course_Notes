@@ -92,10 +92,10 @@ For local conversion of these .md format files, to other friendly formats, I rec
 <ins>Additional Notes for the CCNA v1.1 Exam</ins>
 
 - Day 3a. [How the TCP/IP Model Actually Works](https://github.com/psaumur/CCNA_Course_Notes/blob/main/Course_Notes/TCP_Model.md)
-- Day 21a. [PortFast (STP Toolkit)](https://github.com/psaumur/CCNA_Course_Notes/blob/main/Course_Notes/PortFast%20(STP%20Toolkit).md)
+- Day 21a. [PortFast (STP Toolkit)](https://github.com/psaumur/CCNA_Course_Notes/blob/main/Course_Notes/PortFast.md)
 - Day 21b. [BPDU Guard & BPDU Filter (STP Toolkit)](https://github.com/psaumur/CCNA_Course_Notes/blob/main/Course_Notes/BPDUGuard_BPDU_Filter.md)
 - Day 21c. [Root Guard (STP Toolkit)](https://github.com/psaumur/CCNA_Course_Notes/blob/main/Course_Notes/RootGuard.md)
 - Day 21d. [Loop Guard (STP Toolkit)](https://github.com/psaumur/CCNA_Course_Notes/blob/main/Course_Notes/LoopGuard.md)
-- Day 59a. [AI & Machine Learning]
-- Day 61a. [REST API AUTHENTICATION]
-- Day 63a. [Terraform]
+- Day 59a. [AI & Machine Learning](https://github.com/psaumur/CCNA_Course_Notes/blob/main/Course_Notes/AI_MachineLearning.md)
+- Day 61a. [REST API AUTHENTICATION](https://github.com/psaumur/CCNA_Course_Notes/blob/main/Course_Notes/RestAPI_Authentication.md)
+- Day 63a. [Terraform](https://github.com/psaumur/CCNA_Course_Notes/blob/main/Course_Notes/Terraform.md)
