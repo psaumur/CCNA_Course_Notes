@@ -95,7 +95,7 @@ For local conversion of these .md format files, to other friendly formats, I rec
 - Day 21a. [PortFast (STP Toolkit)](https://github.com/psaumur/CCNA_Course_Notes/blob/main/Course_Notes/PortFast%20(STP%20Toolkit).md)
 - Day 21b. [BPDU Guard & BPDU Filter (STP Toolkit)](https://github.com/psaumur/CCNA_Course_Notes/blob/main/Course_Notes/BPDUGuard_BPDU_Filter.md)
 - Day 21c. [Root Guard (STP Toolkit)](https://github.com/psaumur/CCNA_Course_Notes/blob/main/Course_Notes/RootGuard.md)
-- Day 21d. [Loop Guard (STP Toolkit)]
+- Day 21d. [Loop Guard (STP Toolkit)](https://github.com/psaumur/CCNA_Course_Notes/blob/main/Course_Notes/LoopGuard.md)
 - Day 59a. [AI & Machine Learning]
 - Day 61a. [REST API AUTHENTICATION]
 - Day 63a. [Terraform]
