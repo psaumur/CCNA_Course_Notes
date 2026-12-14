@@ -2,11 +2,11 @@
 
 <aside>
 
-**BPDU Guard**:
+<ins>**BPDU Guard**</ins> :
 
 Automatically disables a port if it receives a BPDU, protecting the STP topology by preventing unauthorized devices from becoming part of the network.
 
-**BPDU Filter**:
+<ins>**BPDU Filter**</ins> :
 
 Stops a port from sending BPDUs or processing received BPDUs.
 
