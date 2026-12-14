@@ -93,7 +93,7 @@ For local conversion of these .md format files, to other friendly formats, I rec
 
 - Day 3a. [How the TCP/IP Model Actually Works]
 - Day 21a. [PortFast (STP Toolkit)](https://github.com/psaumur/CCNA_Course_Notes/blob/main/Course_Notes/PortFast%20(STP%20Toolkit).md)
-- Day 21b. [BPDU Guard & BPDU Filter (STP Toolkit)]
+- Day 21b. [BPDU Guard & BPDU Filter (STP Toolkit)](https://github.com/psaumur/CCNA_Course_Notes/blob/main/Course_Notes/BPDUGuard_BPDU_Filter.md)
 - Day 21c. [Root Guard (STP Toolkit)]
 - Day 21d. [Loop Guard (STP Toolkit)]
 - Day 59a. [AI & Machine Learning]
