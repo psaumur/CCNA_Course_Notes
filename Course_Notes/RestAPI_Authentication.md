@@ -18,7 +18,7 @@ Many APIs track usage for analytics and billing purposes.
 
 ---
 
-### <ins>Types of REST API authentication</ins>
+### <ins>Types of REST API Authentication</ins>
 
 REST APIs use various types of authentication to verify client identity and secure access to resources.
 
