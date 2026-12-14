@@ -1,4 +1,4 @@
-# <ins>Complete CCNA 200-300 Course Notes</ins>
+# <ins>Complete CCNA 200-300 Course Notes for the 1.1 Exam</ins>
 
 This is my repository of my personal notes taken during Jeremy's IT Lab Complete CCNA 200-300 v1.0 course.
 Each "Day" is broken down into individual chapters.
