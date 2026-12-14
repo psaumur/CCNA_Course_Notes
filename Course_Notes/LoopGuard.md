@@ -72,12 +72,9 @@ When a <ins>Loop Guard</ins>-enabled port’s Max Age timer counts down to 0, it
 
 - It enters the <ins>Broken</ins> *(Loop Inconsistent)* state.
 - Like the <ins>Broken</ins> *(Loop Inconsistent)* state triggered by a Root Guard violation, this blocks the port.
-    
-    <aside>
-    
->[!NOTE] :
-    
-     In both cases, the port remains <ins>Up/Up</ins>, but STP blocks it.
+        
+> [!NOTE]
+ In both cases, the port remains <ins>Up/Up</ins>, but STP blocks it.
         
 
 <img width="475" height="226" alt="image" src="https://github.com/user-attachments/assets/650a1e1b-83b2-4201-8dd9-3c7659884bcb" />
@@ -91,10 +88,7 @@ Loop Guard can be enabled in two ways:
     - This enables Loop Guard on <ins>all ports</ins>
     - Use `SW3(config-if)# spanning-tree guard none` to disable it on specific ports, if needed.
 
-
-
-> [!NOTE] :
-
+> [!NOTE]
 <ins>Loop Guard</ins> should be enabled on Root and Non-Designated ports (ports that are supposed to receive BPDUs).
 
 
@@ -102,27 +96,27 @@ Loop Guard can be enabled in two ways:
 
 ### <ins>Loop Guard: CLI Demonstration</ins>
 
-image.png
+<img width="234" height="218" alt="image" src="https://github.com/user-attachments/assets/94435b24-6392-43ec-b042-96095db67c00" />
 
 Using “Per-Port” method:
 
-image.png
+<img width="931" height="220" alt="image" src="https://github.com/user-attachments/assets/369f925f-d172-4b00-a744-3982b83b1ca9" />
 
 Using “Default” method:
 
-image.png
+<img width="931" height="207" alt="image" src="https://github.com/user-attachments/assets/c376898f-5537-43ed-961d-767a1f85123c" />
 
 What if the link connecting SW2-SW3 becomes unidirectional?
 
-image.png
+<img width="381" height="222" alt="image" src="https://github.com/user-attachments/assets/066918c1-a51e-48f8-af81-180cb5e451d3" />
 
-image.png
+<img width="935" height="185" alt="image" src="https://github.com/user-attachments/assets/a85e311b-2307-49f2-b9b5-c94dd3f7be50" />
 
 …. then someone fixes the cable and the connection re-establishes.
 
-image.png
+<img width="241" height="227" alt="image" src="https://github.com/user-attachments/assets/82168511-8473-4be8-81b0-2eb84a88498f" />
 
-image.png
+<img width="936" height="182" alt="image" src="https://github.com/user-attachments/assets/8d9f49e9-7edf-431b-a4df-2c31a1bc852d" />
 
 Loop Guard re-enables the port and SW3’s G0/1 port returns to Non-Designated / Blocking status.
 
@@ -130,7 +124,7 @@ Loop Guard re-enables the port and SW3’s G0/1 port returns to Non-Designated /
 
 ### <ins>Loop Guard & Root Guard</ins>
 
-image.png
+<img width="469" height="222" alt="image" src="https://github.com/user-attachments/assets/8be3f402-4aaf-4052-b423-4af66c230598" />
 
 <ins>Loop Guard</ins> and <ins>Root Guard</ins> are mutually exclusive.
 
@@ -165,8 +159,8 @@ If a Loop Guard-enabled port stops receiving BPDUs, it enters the <ins>Broken</i
 
 Loop Guard can be enabled in <ins>two ways</ins>:
 
-- Per-port: `SW3(config-if)# spanning-tree guard loop`
-- Default: `SW3(config-if)# spanning-tree loopguard default`
+1. Per-port: `SW3(config-if)# spanning-tree guard loop`
+2. Default: `SW3(config-if)# spanning-tree loopguard default`
     - This enables Loop Guard on all ports
     - Use `SW3(config-if)# spanning-tree guard none` to disable it on specific ports, if needed.
 
