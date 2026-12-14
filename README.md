@@ -72,7 +72,7 @@ For local conversion of these .md format files, to other friendly formats, I rec
 - Day 48.  [Security Fundamentals](https://github.com/psaumur/CCNA/blob/main/Course_Notes/Security_Fundamentals.md)
 - Day 49.  [Port Security](https://github.com/psaumur/CCNA/blob/main/Course_Notes/Port_Security.md)
 - Day 50.  [DHCP Snooping](https://github.com/psaumur/CCNA/blob/main/Course_Notes/DHCP_Snooping.md)
-- Day 51.  [Dynamic Arp Inspection](https://github.com/psaumur/CCNA/blob/main/Course_Notes/Dynamic_Arp_Inspection.md)
+- Day 51.  [Dynamic ARP Inspection](https://github.com/psaumur/CCNA/blob/main/Course_Notes/Dynamic_Arp_Inspection.md)
 - Day 52.  [LAN Architectures](https://github.com/psaumur/CCNA/blob/main/Course_Notes/LAN_Architectures.md)
 - Day 53.  [WAN Architectures](https://github.com/psaumur/CCNA/blob/main/Course_Notes/WAN_Architectures.md)
 - Day 54.  [Virtualization and Cloud - Part1](https://github.com/psaumur/CCNA/blob/main/Course_Notes/Virtualizations_and_Cloud_Part1.md)
@@ -89,3 +89,13 @@ For local conversion of these .md format files, to other friendly formats, I rec
 - Day 63.  [ANSIBLE, PUPPET, and CHEF](https://github.com/psaumur/CCNA_Course_Notes/blob/main/Course_Notes/Ansible_Puppet_Chef.md)
 
 ---------------------------------------------------------------------------------------------
+<ins>Additional Notes for the CCNA v1.1 Exam</ins>
+
+- Day 3a. [How the TCP/IP Model Actually Works]
+- Day 21a. [PortFast (STP Toolkit)]
+- Day 21b. [BPDU Guard & BPDU Filter (STP Toolkit)]
+- Day 21c. [Root Guard (STP Toolkit)]
+- Day 21d. [Loop Guard (STP Toolkit)]
+- Day 59a. [AI & Machine Learning]
+- Day 61a. [REST API AUTHENTICATION]
+- Day 63a. [Terraform]
